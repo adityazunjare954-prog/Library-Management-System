@@ -1,0 +1,103 @@
+pytest# Library Management System
+
+## Project Overview
+A beginner-friendly Python project that manages library book records using JSON files. It loads book data, filters available books, generates a library summary, and saves the results.
+
+## Features
+- Load book records from JSON.
+- Filter available books.
+- Generate library statistics.
+- Save summary reports in JSON format.
+- Error handling for missing or invalid files.
+- Logging of application activities.
+- Automated testing using pytest.
+
+## Technologies Used
+- Python
+- JSON
+- Logging
+- Pytest
+
+## Project Structure
+
+```text
+Library-Management-System/
+│
+├── data/
+│   ├── books.json
+│   └── library_summary.json
+│
+├── logs/
+│   └── library.log
+│
+├── main.py
+├── test_main.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+2. Open the project folder.
+
+3. Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+4. Activate it on Windows:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+5. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Project
+
+```bash
+python main.py
+```
+
+## Run Tests
+
+```bash
+python -m pytest test_main.py -v
+```
+
+## Sample Output
+
+```text
+Available Books:
+Python Programming
+Web Development
+
+Library Summary:
+{
+    'total_books': 3,
+    'available_books': 2,
+    'unavailable_books': 1
+}
+```
+
+## Learning Outcomes
+- Python file handling
+- JSON data processing
+- Exception handling
+- Logging
+- Automated testing with pytest
+
+## Author
+Aditya Zunjare

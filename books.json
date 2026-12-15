@@ -1,0 +1,23 @@
+[
+    {
+        "book_id": 101,
+        "title": "Python Programming",
+        "author": "John",
+        "category": "Programming",
+        "available": true
+    },
+    {
+        "book_id": 102,
+        "title": "Data Science",
+        "author": "David",
+        "category": "Technology",
+        "available": false
+    },
+    {
+        "book_id": 103,
+        "title": "Web Development",
+        "author": "Robert",
+        "category": "Programming",
+        "available": true
+    }
+]
